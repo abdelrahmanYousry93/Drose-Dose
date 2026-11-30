@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g19-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>بتراجع لامتحانات نص السنة؟ 👀</div><div class='h1' style='font-size:92px'>خرافة:<br/>قريت الدرس <span class='yellow'>٣ مرات</span><br/>يبقى راجعته</div>" },
+        { "bg": "light", "body": "<div class='h2 muted'>الحقيقة 👇</div><div class='h1' style='font-size:76px;margin-top:20px'>القراية تاني بتخلّي<br/>الكلام <span class='accent'>مألوف</span><br/>مش محفوظ</div><div class='lead muted' style='margin-top:20px'>فتحس إنك فاهم… وفي الامتحان تتسد</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:76px;margin-top:30px'>اقفل الكتاب<br/>واكتب <span class='yellow'>كل اللي فاكره</span></div><div class='lead' style='margin-top:20px;opacity:.85'>من غير ما تبص ولا مرة</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:76px;margin-top:30px'>افتح الكتاب<br/>وصحّح نفسك <span class='accent'>بالأحمر</span></div><div class='lead muted' style='margin-top:20px'>اللي بالأحمر ده اللي تراجعه تاني</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>احفظه 📌 لمراجعة نص السنة<br/><span class='accent'>وابعته لصاحبك اللي بيقرا وخلاص</span></div><div class='lead muted'>وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
