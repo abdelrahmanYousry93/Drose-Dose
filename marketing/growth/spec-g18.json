@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g20-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>POV 👀</div><div class='lead' style='opacity:.8'>بتراجع لامتحانات نص السنة</div><div class='h1' style='font-size:92px;margin-top:20px'>ولوّنت الصفحة<br/><span class='yellow'>كلها</span> بالفسفوري</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:76px'>لما كل حاجة<br/>متعلّم عليها…<br/><span class='accent'>مفيش حاجة مهمة</span></div><div class='lead muted' style='margin-top:20px'>والفسفوري بيديك إحساس إنك ذاكرت وخلاص</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:76px;margin-top:30px'>اقرا الفقرة الأول<br/><span class='yellow'>من غير قلم</span></div><div class='lead' style='margin-top:20px;opacity:.85'>افهمها الأول… وبعدين علّم</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:72px;margin-top:30px'>اقفل الكتاب<br/>وقول فكرتها <span class='accent'>في جملة</span></div><div class='num' style='margin-top:40px'>٣</div><div class='h2' style='font-size:56px;margin-top:20px'>ظلّل <span class='accent'>كلمة واحدة</span><br/>تفكّرك بالجملة دي</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>احفظه 📌 قبل ما تفتح<br/>الفسفوري تاني<br/><span class='accent'>وابعته لصاحبك اللي بيلوّن كل حاجة</span></div><div class='lead muted'>وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
