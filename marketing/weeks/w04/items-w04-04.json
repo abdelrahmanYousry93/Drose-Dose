@@ -1,0 +1,67 @@
+{
+ "week": "w04",
+ "order": 4,
+ "day": "الاثنين",
+ "date": "7 ديسمبر",
+ "time": "8 م",
+ "publishAt": "2026-12-07T20:00:00+02:00",
+ "platforms": [
+  "فيسبوك",
+  "إنستجرام"
+ ],
+ "format": "كاروسيل (7 صور)",
+ "audience": "both",
+ "title": "كاروسيل: «كل اللي محتاج تعرفه عن دروس Dose في 5 أسئلة»",
+ "brief": "كاروسيل الأسئلة الشائعة من خطة الشهر (الأسبوع الرابع). الرسالة 1 و2. الإجابات من الموقع وردود الواتساب المعتمدة (الدفع إنستاباي/فودافون كاش ورفع صورة التحويل من صفحة الحجز). سؤال الإلغاء والاسترداد اتشال عمدًا — السياسة لسه ماتحسمتش. مافيهاش «احجز»: /api/sessions فاضي يوم 3 ديسمبر — مفيش جلسة قابلة للحجز. لو اتغيرت طرق الدفع قولّنا قبل الموافقة.",
+ "caption": "كل اللي محتاج تعرفه عن دروس Dose في 5 أسئلة 👇\nبتدفع على إيه، لوحدك ولا مع صحابك، الجلسة فين، بتدفع إزاي، ولو مش لاقي ميعاد تعمل إيه.\nاحفظ البوست 🔖 ولو عندك سؤال تاني اكتبه في الكومنتات وهنرد عليك.\n\n#ثانوية_عامة #تالتة_اعدادي #مذاكرة #Dose",
+ "howTo": "بيتنشر أوتوماتيك كألبوم على فيسبوك وإنستجرام بالترتيب بعد موافقتك.",
+ "media": [
+  "/m/w04/dose-w04-carousel-1.jpg",
+  "/m/w04/dose-w04-carousel-2.jpg",
+  "/m/w04/dose-w04-carousel-3.jpg",
+  "/m/w04/dose-w04-carousel-4.jpg",
+  "/m/w04/dose-w04-carousel-5.jpg",
+  "/m/w04/dose-w04-carousel-6.jpg",
+  "/m/w04/dose-w04-carousel-7.jpg"
+ ],
+ "assets": [
+  {
+   "url": "/_blob/5f07089c5ed22ccde1844492b2840936",
+   "name": "dose-w04-carousel-1.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/489373f02338b78576d2341f4a4601a4",
+   "name": "dose-w04-carousel-2.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/d2f0da735f850bcd25b7b6e55f31bd64",
+   "name": "dose-w04-carousel-3.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/dc1b19e08aa139542b9d132e2dfcde12",
+   "name": "dose-w04-carousel-4.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/000656f60b1d294d162e342f3459629a",
+   "name": "dose-w04-carousel-5.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/a76143d4f0a86e1850b6e32fe6e0c58a",
+   "name": "dose-w04-carousel-6.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/1ac03074c237640d8218e5a70c7d2c15",
+   "name": "dose-w04-carousel-7.png",
+   "kind": "image"
+  }
+ ],
+ "role": "designer",
+ "status": "review",
+ "updatedAt": "2026-12-03T15:00:00Z"
+}
