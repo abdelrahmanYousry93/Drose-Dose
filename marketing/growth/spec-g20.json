@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g22-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>قول كده بدل كده 👇</div><div class='h1' style='font-size:92px'>بطّل تقول:<br/><span class='yellow'>«الدرس ده<br/>مش هييجي»</span></div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='lead muted' style='margin-top:30px;text-decoration:line-through'>«مش هييجي.. هسيبه»</div><div class='h1' style='font-size:76px;margin-top:10px'>قول: «هفهم <span class='accent'>فكرته</span><br/>وأحل عليه مسألتين»</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='lead' style='margin-top:30px;text-decoration:line-through'>«صعب.. هأجّله للآخر»</div><div class='h1' style='font-size:76px;margin-top:10px'>قول: «هبدأ بيه<br/>وأنا لسه <span class='yellow'>فايق</span>»</div>" },
+        { "bg": "light", "body": "<div class='h2'>الدرس اللي بتهرب منه<br/>ساعة تركيز واحدة<br/><span class='accent'>ممكن تقفله</span></div><div class='lead muted' style='margin-top:30px'>الدرس اللي واقف معاك<br/>مش لازم يوقفك</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>دايمًا بيقول <span class='accent'>«مش هييجي»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
