@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g23-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>امتحانات نص السنة جاية 👇</div><div class='h1' style='font-size:96px'>٣ حاجات<br/>جوّه اللجنة<br/><span class='yellow'>بتفرق</span></div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>اقرا الورقة<br/><span class='accent'>كلها</span> الأول</div><div class='lead muted' style='margin-top:20px'>قبل ما تكتب حرف..<br/>اعرف إيه اللي مستنيك</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>ابدأ بالسؤال<br/>اللي <span class='yellow'>واثق منه</span></div><div class='lead' style='margin-top:20px'>تكسب وقت وثقة..<br/>والصعب هيبان أسهل بعدين</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:80px;margin-top:30px'>سيب آخر<br/><span class='accent'>١٠ دقايق</span><br/>للمراجعة</div><div class='lead muted' style='margin-top:20px'>سؤال نسيته؟ وحدة ناقصة؟<br/>إجابة في المكان الغلط؟</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>معاك في <span class='accent'>اللجنة</span> 😅</div><div class='lead muted'>احفظه 📌 للامتحان وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
