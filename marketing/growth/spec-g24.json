@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g26-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ ✋</div><div class='h1' style='font-size:92px'>قاعد قدام<br/>مسألة ومش عارف<br/><span class='yellow'>تبدأ منين؟</span></div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>اكتب <span class='accent'>المعطى</span><br/>و<span class='accent'>المطلوب</span></div><div class='lead muted' style='margin-top:20px'>في سطرين قبل أي حاجة..<br/>نص الحل بيبان هنا</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>دوّر على قانون<br/>فيه <span class='yellow'>الاتنين</span></div><div class='lead' style='margin-top:20px'>المعطى والمطلوب مع بعض..<br/>ده غالبًا أول خطوة</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:80px;margin-top:30px'>لسه واقف؟<br/>ارجع <span class='accent'>لمثال محلول</span><br/>شبهها</div><div class='lead muted' style='margin-top:20px'>قارن خطوة بخطوة..<br/>وشوف وقفت فين بالظبط</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>احفظه 📌<br/>لأول مسألة <span class='accent'>تقفلك</span></div><div class='lead muted'>ابعته لصاحبك وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
