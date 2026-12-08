@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g27-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>قول كده بدل كده 👇</div><div class='h1' style='font-size:92px'>بطّل تقول:<br/><span class='yellow'>«أنا مش بتاع<br/>المادة دي»</span></div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='lead muted' style='margin-top:30px;text-decoration:line-through'>«أنا فاشل في الرياضة»</div><div class='h1' style='font-size:76px;margin-top:10px'>قول: «فيه <span class='accent'>درس معيّن</span><br/>لسه مقفلتوش»</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='lead' style='margin-top:30px;text-decoration:line-through'>«المادة كلها مش داخلة دماغي»</div><div class='h1' style='font-size:76px;margin-top:10px'>قول: «هعرف أنا<br/>وقفت <span class='yellow'>فين بالظبط</span>»</div>" },
+        { "bg": "light", "body": "<div class='h2'>المادة مش كلها صعبة..<br/>غالبًا <span class='accent'>جزئية واحدة</span><br/>هي اللي مقفلاك</div><div class='lead muted' style='margin-top:30px'>الدرس اللي واقف معاك<br/>مش لازم يوقفك</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>دايمًا بيقول <span class='accent'>«مش بتاعتي»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
