@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g28-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو تالتة إعدادي؟ ✋</div><div class='h1' style='font-size:90px'>عندك يوم أجازة<br/>قبل نص السنة؟<br/><span class='yellow'>قسّمه كده</span></div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>الصبح:<br/><span class='accent'>الدرس اللي<br/>واقف معاك</span></div><div class='lead muted' style='margin-top:20px'>أصعب حاجة..<br/>وانت لسه دماغك فايقة</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>بعد الضهر:<br/><span class='yellow'>حل أسئلة</span></div><div class='lead' style='margin-top:20px'>على اللي خلّصته بس..<br/>من غير ما تبص في الكتاب</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:80px;margin-top:30px'>بالليل:<br/>راجع <span class='accent'>غلطاتك</span><br/>وبس</div><div class='lead muted' style='margin-top:20px'>متفتحش درس جديد<br/>آخر اليوم</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>احفظه 📌<br/>لأول يوم <span class='accent'>أجازة</span> جاي</div><div class='lead muted'>ابعته لصاحبك وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
