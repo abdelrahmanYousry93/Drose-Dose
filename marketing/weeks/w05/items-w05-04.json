@@ -1,0 +1,61 @@
+{
+ "week": "w05",
+ "order": 4,
+ "day": "الاثنين",
+ "date": "14 ديسمبر",
+ "time": "8 م",
+ "platforms": [
+  "فيسبوك",
+  "إنستجرام"
+ ],
+ "format": "كاروسيل (6 صور)",
+ "audience": "both",
+ "title": "كاروسيل: «خطة الـ٤ أسابيع لحد نص السنة»",
+ "brief": "القطعة الأساسية للحفظ: كل أسبوع هدف واحد (دروس واقفة ← أسئلة ← امتحان كامل ← غلطات). الرسالة 3. نصايح مذاكرة عامة، مش محتاجة مدرس. مفيهاش «احجز»: /api/sessions فاضي يوم 10 ديسمبر.",
+ "caption": "خطة الـ٤ أسابيع لحد نص السنة 📌 كل أسبوع هدف واحد بس:\n١. اقفل الدروس اللي واقفة معاك\n٢. حل أسئلة على كل درس\n٣. امتحان كامل لكل مادة\n٤. راجع غلطاتك والملخصات بس\nاحفظ الخطة علشان ترجعلها كل أسبوع 🔖\n\n#ثانوية_عامة #تالتة_اعدادي #مذاكرة #Dose #امتحانات_نص_السنة",
+ "howTo": "بيتنشر أوتوماتيك كألبوم على فيسبوك وإنستجرام بالترتيب بعد موافقتك.",
+ "role": "designer",
+ "status": "review",
+ "updatedAt": "2026-12-10T08:22:48Z",
+ "assets": [
+  {
+   "url": "/_blob/ffe7655696bd000765ae719ff9e472a5",
+   "name": "dose-w05-carousel-1.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/9248370ecc225dd8dc027a7416fcb601",
+   "name": "dose-w05-carousel-2.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/bf823e82e70796d643d23c1814b91e4d",
+   "name": "dose-w05-carousel-3.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/013e7a4d26814be92c81e6e078138d21",
+   "name": "dose-w05-carousel-4.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/0af2c8d08e22713014329c0ace8a25ed",
+   "name": "dose-w05-carousel-5.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/ddb118f6f0b355114649a407539badba",
+   "name": "dose-w05-carousel-6.png",
+   "kind": "image"
+  }
+ ],
+ "publishAt": "2026-12-14T20:00:00+02:00",
+ "media": [
+  "/m/w05/dose-w05-carousel-1.jpg",
+  "/m/w05/dose-w05-carousel-2.jpg",
+  "/m/w05/dose-w05-carousel-3.jpg",
+  "/m/w05/dose-w05-carousel-4.jpg",
+  "/m/w05/dose-w05-carousel-5.jpg",
+  "/m/w05/dose-w05-carousel-6.jpg"
+ ]
+}
