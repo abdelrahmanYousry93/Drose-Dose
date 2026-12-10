@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g29-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ خرافة ولا حقيقة 👇</div><div class='h1' style='font-size:92px'>«هخلّص المنهج<br/>الأول.. <span class='yellow'>وبعدين<br/>أبدأ أحل»</span></div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:110px'>خرافة ❌</div><div class='h2' style='margin-top:20px'>هتيجي تحل في الآخر..<br/>تلاقي نفسك <span class='accent'>ناسي<br/>أول درس</span></div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>خلّصت درس؟<br/>حل عليه <span class='yellow'>كام سؤال</span><br/>في نفس اليوم</div><div class='lead' style='margin-top:20px'>قبل ما تفتح اللي بعده</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>غلطت؟ <span class='accent'>حلو!</span></div><div class='lead muted' style='margin-top:20px'>كده عرفت الجزئية اللي واقفة معاك<br/>وانت لسه معاك وقت..<br/>مش ليلة الامتحان</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي لسه<br/>بيقول <span class='accent'>«هحل في الآخر»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
