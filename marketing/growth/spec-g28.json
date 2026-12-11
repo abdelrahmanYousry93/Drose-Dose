@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g30-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ أول يوم مراجعة 👀</div><div class='h1' style='font-size:88px'>فتحت الكتاب<br/>تراجع.. لقيت درس<br/><span class='yellow'>مش فاكر إنك<br/>أخدته أصلًا</span> 😶</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:96px'>متتخضّش 🙌</div><div class='h2' style='margin-top:20px'>ده بيحصل لناس كتير..<br/>والمهم إنك <span class='accent'>اكتشفته<br/>دلوقتي</span> مش في اللجنة</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>اكتبه في ورقة<br/>اسمها <span class='yellow'>«دروس واقفة<br/>معايا»</span></div><div class='lead' style='margin-top:20px'>متعدّيهوش وتقول «بعدين»</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>ابدأ بيه <span class='accent'>النهارده</span><br/>من الأمثلة المحلولة</div><div class='lead muted' style='margin-top:20px'>وبعدين ارجع للشرح..<br/>هتلاقيه أسهل بكتير</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>هيلاقي نفسه كده <span class='accent'>😅</span></div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
