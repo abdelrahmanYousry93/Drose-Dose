@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g31-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ حيلة مراجعة في ٣ خطوات 👇</div><div class='h1' style='font-size:92px'>خلّي الكتاب<br/><span class='yellow'>يسألك</span> انت..<br/>بدل ما تقراه بس ✍️</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>بعد كل فقرة<br/>اكتب <span class='yellow'>سؤال واحد</span><br/>عليها في الهامش</div><div class='lead' style='margin-top:20px'>سؤال قصير.. زي ما المدرس هيسأله</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>آخر المذاكرة<br/><span class='accent'>غطّي الشرح</span><br/>بورقة</div><div class='lead muted' style='margin-top:20px'>وجاوب على أسئلة الهامش بس<br/>من دماغك</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:80px;margin-top:30px'>وقفت في سؤال؟<br/><span class='accent'>علّم عليه</span></div><div class='lead muted' style='margin-top:20px'>ده بالظبط اللي هتراجعه بكرة..<br/>مش الدرس كله من الأول</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>جرّبها في أول درس<br/>تراجعه <span class='accent'>النهارده</span> 💪</div><div class='lead muted'>احفظه 📌 وابعته لصاحبك وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
