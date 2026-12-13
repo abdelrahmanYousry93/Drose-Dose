@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g32-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ قول كده بدل كده 👇</div><div class='h1' style='font-size:92px'>بطّل تقول<br/><span class='yellow'>«لسه بدري<br/>على الامتحانات»</span> 🙅</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>«بدري» دي<br/>بتفضل بدري..<br/><span class='accent'>لحد ما تبقى<br/>متأخر</span> 😅</div>" },
+        { "bg": "blue", "body": "<div class='h2' style='font-size:60px'>قول بدلها:</div><div class='h1' style='font-size:84px;margin-top:20px'>«كل يوم<br/>هقفل <span class='yellow'>درس واحد</span><br/>واقف معايا»</div>" },
+        { "bg": "light", "body": "<div class='num'>✓</div><div class='h1' style='font-size:80px;margin-top:30px'>درس واحد في اليوم<br/>يعني <span class='accent'>كل أسبوع</span><br/>٧ دروس اتقفلوا</div><div class='lead muted' style='margin-top:20px'>من غير ضغط آخر ليلة</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>لسه شايف إنه <span class='accent'>بدري</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
