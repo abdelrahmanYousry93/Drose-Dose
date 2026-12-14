@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g33-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ نصيحة لموسم المراجعة 👇</div><div class='h1' style='font-size:88px'>بتقعد تذاكر<br/><span class='yellow'>ساعات ورا بعض</span><br/>وتقوم فاكر<br/>ولا حاجة؟ 😵</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:84px;margin-top:30px'>ذاكر<br/><span class='yellow'>٢٥ دقيقة</span> وبس</div><div class='lead' style='margin-top:20px'>درس واحد قدامك..<br/>والموبايل في أوضة تانية</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:84px;margin-top:30px'>ريّح<br/><span class='accent'>٥ دقايق</span> بجد</div><div class='lead muted' style='margin-top:20px'>قوم اتحرك واشرب مية..<br/>مش تفتح السوشيال</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:80px;margin-top:30px'>بعد ٤ مرات<br/>خد <span class='accent'>بريك أطول</span></div><div class='lead muted' style='margin-top:20px'>وقبل ما ترجع اسأل نفسك:<br/>إيه اللي فهمته؟</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>جرّبها في مذاكرة<br/><span class='accent'>النهارده</span> ⏱️</div><div class='lead muted'>احفظه 📌 وابعته لصاحبك وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
