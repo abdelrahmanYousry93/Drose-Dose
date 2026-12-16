@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g35-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='lead' style='opacity:.8;margin-top:10px'>POV</div><div class='h1' style='font-size:88px'>بتحل مسألة..<br/>وبعد <span class='yellow'>أول سطر</span><br/>بتبص على الحل 👀</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>وتقول:<br/><span class='accent'>«آه.. ما أنا<br/>كنت عارفها»</span> 😅</div><div class='lead muted' style='margin-top:30px'>وفي الامتحان..<br/>مفيش حل تبص عليه</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>ادّي نفسك<br/><span class='yellow'>٥ دقايق</span> الأول</div><div class='lead' style='margin-top:20px'>واكتب أي حاجة تعرفها..<br/>حتى لو مش متأكد</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:76px;margin-top:30px'>وقفت؟ بص على<br/><span class='accent'>أول خطوة بس</span></div><div class='lead muted' style='margin-top:20px'>واقفل الحل..<br/>وكمّل الباقي بنفسك</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>بيبص على <span class='accent'>الحل</span> بسرعة 👀</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
