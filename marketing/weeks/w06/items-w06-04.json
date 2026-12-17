@@ -1,0 +1,61 @@
+{
+ "week": "w06",
+ "order": 4,
+ "day": "الاثنين",
+ "date": "21 ديسمبر",
+ "time": "8 م",
+ "platforms": [
+  "فيسبوك",
+  "إنستجرام"
+ ],
+ "format": "كاروسيل (6 صور)",
+ "audience": "both",
+ "title": "كاروسيل: «ورقة الغلطات — أهم ورقة قبل نص السنة»",
+ "brief": "القطعة الأساسية للأسبوع، للحفظ. الرسالة 3. بتكمّل الأسبوع التاني من «خطة الـ٤ أسابيع» (حل أسئلة + ورقة غلطات). مفيهاش «احجز»: /api/sessions فاضي يوم 17 ديسمبر.",
+ "caption": "أهم ورقة قبل نص السنة: ورقة الغلطات 📝\n١. قسّمها ٣ عمدان: السؤال، غلطت ليه، الحل الصح\n٢. اكتب الغلطة بالظبط — «نسيت الإشارة السالبة» مش «غلطت في الحساب»\n٣. ارجعلها بعد يوم و٣ أيام وأسبوع\nوليلة الامتحان راجعها هي الأول.\nاحفظ البوست 🔖\n\n#ثانوية_عامة #تالتة_اعدادي #مذاكرة #Dose #امتحانات_نص_السنة",
+ "howTo": "بيتنشر أوتوماتيك كألبوم على فيسبوك وإنستجرام بعد موافقتك.",
+ "role": "designer",
+ "assets": [
+  {
+   "url": "/_blob/dfa5514eae62df3bc935cd5ea34caffb",
+   "name": "dose-w06-carousel-1.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/2a37c05ed4f826485c089ffb9146d9e3",
+   "name": "dose-w06-carousel-2.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/77a56786aae1a01b7e0b57670eb561c8",
+   "name": "dose-w06-carousel-3.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/31eabdff832cd4589d52bfe29a88fabc",
+   "name": "dose-w06-carousel-4.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/49feeaf41e64e215b394d4ad622efeee",
+   "name": "dose-w06-carousel-5.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/81de068d6dbdb055a2567cc2d2f0bf65",
+   "name": "dose-w06-carousel-6.png",
+   "kind": "image"
+  }
+ ],
+ "publishAt": "2026-12-21T20:00:00+02:00",
+ "media": [
+  "/m/w06/dose-w06-carousel-1.jpg",
+  "/m/w06/dose-w06-carousel-2.jpg",
+  "/m/w06/dose-w06-carousel-3.jpg",
+  "/m/w06/dose-w06-carousel-4.jpg",
+  "/m/w06/dose-w06-carousel-5.jpg",
+  "/m/w06/dose-w06-carousel-6.jpg"
+ ],
+ "status": "review",
+ "updatedAt": "2026-12-17T09:30:00Z"
+}
