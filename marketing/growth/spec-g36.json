@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g38-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h1' style='font-size:84px;margin-top:20px'>قبل ما تنام النهارده<br/><span class='yellow'>اعمل الحاجة دي</span></div><div class='lead' style='margin-top:20px;opacity:.8'>١٠ دقايق بس</div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:84px;margin-top:30px'>اقفل <span class='accent'>الكتاب</span><br/>والموبايل</div><div class='lead muted' style='margin-top:20px'>وهات ورقة فاضية</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>اكتب من دماغك<br/><span class='yellow'>٣ حاجات ذاكرتها<br/>النهارده</span></div><div class='lead' style='margin-top:20px'>قانون.. تعريف.. خطوة حل</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='lead muted' style='margin-top:30px'>اللي مقدرتش تكتبه؟</div><div class='h1' style='font-size:80px;margin-top:20px'>ده أول حاجة<br/><span class='accent'>تراجعها بكرة</span></div><div class='lead muted' style='margin-top:20px'>وكده عرفت الدرس<br/>اللي واقف معاك</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>بيذاكر <span class='accent'>بالليل</span> 🌙</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
