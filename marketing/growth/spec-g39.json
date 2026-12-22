@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g41-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h1' style='font-size:84px;margin-top:20px'>سؤال «اختر»<br/><span class='yellow'>الاختيارات كلها<br/>شكلها صح؟</span> 😵</div><div class='lead' style='margin-top:20px'>جرّب الحيلة دي</div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:84px;margin-top:30px'><span class='accent'>غطّي</span><br/>الاختيارات بإيدك</div><div class='lead muted' style='margin-top:20px'>واقرا السؤال لوحده الأول</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>٢</div><div class='h1' style='font-size:84px;margin-top:30px'>حلّه <span class='yellow'>بنفسك</span><br/>على الورقة</div><div class='lead' style='margin-top:20px'>كأنه سؤال مقالي..<br/>من غير ما تبص تحت</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:84px;margin-top:30px'>دوّر على <span class='accent'>إجابتك</span><br/>وسط الاختيارات</div><div class='lead muted' style='margin-top:20px'>مش لاقيها؟ ارجع لخطواتك..<br/>الغلطة غالبًا في سطر منهم</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>بيتلخبط في <span class='accent'>«اختر»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
