@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g42-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h2' style='margin-top:20px'>قول كده بدل كده</div><div class='h1' style='font-size:84px;margin-top:20px'>بطّل تقول:<br/><span class='yellow'>«دي غلطة سهو»</span> 🙄</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>كلمة <span class='accent'>«سهو»</span><br/>بتخليك تعدّي<br/>الغلطة</div><div class='lead muted' style='margin-top:20px'>وترجع تغلطها تاني..<br/>بس المرة دي جوّه اللجنة</div>" },
+        { "bg": "blue", "body": "<div class='h2'>قول بدلها:</div><div class='h1' style='font-size:84px;margin-top:20px'><span class='yellow'>«غلطت فين<br/>بالظبط؟»</span></div><div class='lead' style='margin-top:20px'>إشارة؟ رقم نقلته غلط؟<br/>خطوة نسيتها؟</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>اكتبها في<br/><span class='accent'>ورقة الغلطات</span></div><div class='lead muted' style='margin-top:20px'>الغلطة وسببها في سطر..<br/>وبُصّ عليها قبل الامتحان</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>كل غلطاته <span class='accent'>«سهو»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
