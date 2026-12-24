@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g43-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h1' style='font-size:84px;margin-top:20px'>خلّصت امتحان؟<br/><span class='yellow'>متعملش كده</span> 🛑</div><div class='lead' style='margin-top:20px'>على باب اللجنة:<br/>«حليت كام في السؤال التالت؟»</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:80px'>تراجع الإجابات<br/>مع صحابك<br/><span class='accent'>بعد الامتحان</span></div><div class='lead muted' style='margin-top:20px'>مش هتغيّر درجتك..<br/>بس هتبوّظ مودك للامتحان الجاي</div>" },
+        { "bg": "blue", "body": "<div class='h2'>اعمل بدلها:</div><div class='num' style='background:#FFC30A;color:#0B1F6B;margin-top:30px'>١</div><div class='h1' style='font-size:80px;margin-top:20px'><span class='yellow'>روّح على طول</span></div><div class='num' style='background:#FFC30A;color:#0B1F6B;margin-top:30px'>٢</div><div class='h1' style='font-size:80px;margin-top:20px'>كُل واتريّح<br/><span class='yellow'>نص ساعة</span></div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:84px;margin-top:30px'>افتح <span class='accent'>المادة<br/>الجاية</span></div><div class='lead muted' style='margin-top:20px'>واللي ضايقك في الامتحان؟<br/>اكتبه في ورقة الغلطات وكمّل</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>بيستناك على <span class='accent'>باب اللجنة</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
