@@ -1,0 +1,61 @@
+{
+ "week": "w07",
+ "order": 4,
+ "day": "الاثنين",
+ "date": "28 ديسمبر",
+ "time": "8 م",
+ "platforms": [
+  "فيسبوك",
+  "إنستجرام"
+ ],
+ "format": "كاروسيل (6 صور)",
+ "audience": "both",
+ "title": "كاروسيل: «امتحان تجريبي في البيت — ٤ خطوات»",
+ "brief": "القطعة الأساسية للأسبوع، للحفظ. الرسالة 3. بتكمّل ورقة الغلطات بتاعة الأسبوع اللي فات. مفيهاش «احجز»: /api/sessions فاضي يوم 24 ديسمبر.",
+ "caption": "امتحان تجريبي في البيت — ٤ خطوات تخلّي اللجنة مش غريبة عليك 📝\n١. اختار امتحان كامل لمادة واحدة\n٢. اعمل جو اللجنة: عدّاد، الموبايل بره، من غير كتاب\n٣. صحّح بنفسك بالأحمر، وكل غلطة لورقة الغلطات\n٤. اسأل نفسك: غلطت فين؟ الوقت كفّاني؟ أنهي درس لسه واقف معايا؟\nالدرجة مش المهم — المهم عرفت تراجع إيه.\nاحفظ البوست 🔖\n\n#ثانوية_عامة #تالتة_اعدادي #مذاكرة #Dose #امتحانات_نص_السنة",
+ "howTo": "بيتنشر أوتوماتيك كألبوم على فيسبوك وإنستجرام بعد موافقتك.",
+ "role": "designer",
+ "assets": [
+  {
+   "url": "/_blob/972494e7de1f913fce36c24661643234",
+   "name": "dose-w07-carousel-1.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/42bdbe9574abf68db78c5009c21cbb1d",
+   "name": "dose-w07-carousel-2.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/6f43fb9d933290bae676cb18c2487cc3",
+   "name": "dose-w07-carousel-3.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/36ffe43a64975282545f5d863bbcc48c",
+   "name": "dose-w07-carousel-4.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/90b57ce86aabde7e9ece2f43c2a19ca3",
+   "name": "dose-w07-carousel-5.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/b67cc5144829df73c1daa7056c50b86d",
+   "name": "dose-w07-carousel-6.png",
+   "kind": "image"
+  }
+ ],
+ "publishAt": "2026-12-28T20:00:00+02:00",
+ "media": [
+  "/m/w07/dose-w07-carousel-1.jpg",
+  "/m/w07/dose-w07-carousel-2.jpg",
+  "/m/w07/dose-w07-carousel-3.jpg",
+  "/m/w07/dose-w07-carousel-4.jpg",
+  "/m/w07/dose-w07-carousel-5.jpg",
+  "/m/w07/dose-w07-carousel-6.jpg"
+ ],
+ "status": "review",
+ "updatedAt": "2026-12-24T11:45:00Z"
+}
