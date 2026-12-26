@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g45-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h1' style='font-size:84px;margin-top:20px'>قعدت ٢٠ دقيقة<br/><span class='yellow'>على مسألة واحدة</span><br/>في الامتحان</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:80px'>والوقت خلص..<br/>وفيه أسئلة<br/><span class='accent'>ملحقتهاش</span> 😶</div><div class='lead muted' style='margin-top:20px'>وكانت أسهل من المسألة دي!</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>سؤال وقّفك؟<br/><span class='yellow'>علّم عليه وكمّل</span></div><div class='lead' style='margin-top:20px'>متدّيلوش أكتر من دقيقتين<br/>في اللفة الأولى</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>ارجعله<br/><span class='accent'>في الآخر</span></div><div class='lead muted' style='margin-top:20px'>بعد ما ضمنت درجات السهل<br/>وبدماغ رايقة</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/><span class='accent'>بيقف عند مسألة</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
