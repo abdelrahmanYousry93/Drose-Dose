@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g46-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h1' style='font-size:84px;margin-top:20px'>حلّيت صح..<br/><span class='yellow'>وخدت صفر؟</span></div><div class='lead' style='margin-top:20px'>عشان جاوبت على حاجة<br/>غير المطلوبة 😶</div>" },
+        { "bg": "blue", "body": "<div class='num' style='background:#FFC30A;color:#0B1F6B'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>حط خط<br/><span class='yellow'>تحت المطلوب</span></div><div class='lead' style='margin-top:20px'>قبل ما تكتب أي حاجة<br/>اعرف السؤال عايز إيه بالظبط</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>دايرة<br/><span class='accent'>على المُعطى</span></div><div class='lead muted' style='margin-top:20px'>كل رقم وكل كلمة مهمة<br/>عشان متسيبش حاجة وراك</div>" },
+        { "bg": "light", "body": "<div class='num'>٣</div><div class='h1' style='font-size:80px;margin-top:30px'>خلّصت؟<br/><span class='accent'>ارجع للخط</span></div><div class='lead muted' style='margin-top:20px'>واسأل نفسك:<br/>«إجابتي بترد على ده؟»</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/><span class='accent'>بيجاوب غير المطلوب</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
