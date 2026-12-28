@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g47-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h2' style='margin-top:20px'>قول كده بدل كده</div><div class='h1' style='font-size:84px;margin-top:20px'>بطّل تقول:<br/><span class='yellow'>«مش هلحق»</span> 😩</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>كلمة <span class='accent'>«مش هلحق»</span><br/>بتخليك تقفل<br/>الكتاب</div><div class='lead muted' style='margin-top:20px'>وتضيّع اليوم كله<br/>وانت قلقان من غير ما تبدأ</div>" },
+        { "bg": "blue", "body": "<div class='h2'>قول بدلها:</div><div class='h1' style='font-size:84px;margin-top:20px'><span class='yellow'>«هقفل درس<br/>واحد النهارده»</span></div><div class='lead' style='margin-top:20px'>درس واحد بس..<br/>مش المنهج كله</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>قفلته؟<br/><span class='accent'>علّم عليه ✅</span></div><div class='lead muted' style='margin-top:20px'>وبكره الدرس اللي بعده..<br/>درس ورا درس المنهج بيخلص</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>كل يوم يقول <span class='accent'>«مش هلحق»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
