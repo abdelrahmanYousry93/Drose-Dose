@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g49-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h2' style='margin-top:20px'><span class='yellow'>خرافة:</span></div><div class='h1' style='font-size:84px;margin-top:10px'>«ملخص صاحبي<br/>زي ملخصي<br/>بالظبط»</div><div class='lead' style='margin-top:20px'>تصوّره من الجروب<br/>وتقول كده راجعت؟</div>" },
+        { "bg": "blue", "body": "<div class='h2'>الحقيقة:</div><div class='h1' style='font-size:84px;margin-top:20px'>ملخصك <span class='yellow'>إنت</span><br/>هو اللي<br/>بيفهّمك</div><div class='lead' style='margin-top:20px'>وانت بتكتبه بتختار المهم<br/>وتربطه بكلامك</div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>اكتب الدرس<br/><span class='accent'>بكلامك إنت</span></div><div class='lead muted' style='margin-top:20px'>من دماغك الأول<br/>من غير ما تبص في الكتاب</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>قارن بملخص صاحبك<br/><span class='accent'>وكمّل اللي ناقصك</span></div><div class='lead muted' style='margin-top:20px'>بقلم لون تاني<br/>عشان تعرف كنت ناسي إيه</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/><span class='accent'>بيصوّرلك ملخصاته</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
