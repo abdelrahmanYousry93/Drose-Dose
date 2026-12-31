@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g50-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h2' style='margin-top:20px'><span class='yellow'>POV</span> 👀</div><div class='h1' style='font-size:84px;margin-top:10px'>عملت جدول مذاكرة<br/>ملوّن وحلو..<br/><span class='yellow'>ومابدأتش</span> 😅</div><div class='lead' style='margin-top:20px'>ساعة بتظبط الألوان<br/>والكتاب لسه مقفول</div>" },
+        { "bg": "blue", "body": "<div class='h2'>الحقيقة:</div><div class='h1' style='font-size:84px;margin-top:20px'>الجدول<br/><span class='yellow'>مش مذاكرة</span></div><div class='lead' style='margin-top:20px'>أصعب حتة هي البداية<br/>فخلّيها صغيرة جدًا</div>" },
+        { "bg": "light", "body": "<div class='num'>١</div><div class='h1' style='font-size:80px;margin-top:30px'>اختار <span class='accent'>أصغر خطوة</span></div><div class='lead muted' style='margin-top:20px'>سؤال واحد من درس النهارده<br/>مش «المادة كلها»</div>" },
+        { "bg": "light", "body": "<div class='num'>٢</div><div class='h1' style='font-size:80px;margin-top:30px'>ابدأ <span class='accent'>٥ دقايق بس</span></div><div class='lead muted' style='margin-top:20px'>اقفل الجدول وافتح الكتاب<br/>وغالبًا هتكمّل لوحدك</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/><span class='accent'>بيعمل جداول أكتر<br/>ما بيذاكر</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
