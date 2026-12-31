@@ -1,0 +1,61 @@
+{
+ "week": "w08",
+ "order": 4,
+ "day": "الاثنين",
+ "date": "4 يناير",
+ "time": "8 م",
+ "platforms": [
+  "فيسبوك",
+  "إنستجرام"
+ ],
+ "format": "كاروسيل (6 صور)",
+ "audience": "both",
+ "title": "كاروسيل: «المراجعة الأخيرة — ٤ قواعد»",
+ "brief": "القطعة الأساسية للأسبوع، للحفظ. الرسالة 3. بتقفل خطة الـ٤ أسابيع (ورقة الغلطات ← امتحان تجريبي ← تثبيت). مهارات مراجعة مش معلومة منهج، فمش محتاجة مدرس. مفيهاش «احجز»: /api/sessions فاضي يوم 31 ديسمبر.",
+ "caption": "المراجعة الأخيرة — ٤ قواعد علشان متتوهش وانت قرّبت 📝\n١. ابدأ بورقة الغلطات كل يوم قبل أي حاجة\n٢. الملخص مش الكتاب: ملخصك إنت، والقوانين والتعريفات في ورقة\n٣. امتحان بالوقت كل يومين، والغلطات الجديدة للورقة\n٤. متبدأش درس جديد: لو فيه درس فايتك خد فكرته الأساسية بس، ونام في ميعادك\nآخر أيام = تثبيت، مش بداية. احفظ البوست 🔖\n\n#ثانوية_عامة #تالتة_اعدادي #مذاكرة #Dose #امتحانات_نص_السنة",
+ "howTo": "بيتنشر أوتوماتيك كألبوم على فيسبوك وإنستجرام بعد موافقتك.",
+ "role": "designer",
+ "assets": [
+  {
+   "url": "/_blob/7a0fdf2dc2df8f05c788ecd5de36c964",
+   "name": "dose-w08-carousel-1.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/77717284fed914ea487a0ae6abb54021",
+   "name": "dose-w08-carousel-2.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/98e9a13c957f599f43f684132910f34b",
+   "name": "dose-w08-carousel-3.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/a8be59bc7d60e70ed60f2cba2a5a7c8f",
+   "name": "dose-w08-carousel-4.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/2a2c8dd54d7bead65fc134b430939c2f",
+   "name": "dose-w08-carousel-5.png",
+   "kind": "image"
+  },
+  {
+   "url": "/_blob/0ddd22f539da0c885538cd962a1ca369",
+   "name": "dose-w08-carousel-6.png",
+   "kind": "image"
+  }
+ ],
+ "publishAt": "2027-01-04T20:00:00+02:00",
+ "media": [
+  "/m/w08/dose-w08-carousel-1.jpg",
+  "/m/w08/dose-w08-carousel-2.jpg",
+  "/m/w08/dose-w08-carousel-3.jpg",
+  "/m/w08/dose-w08-carousel-4.jpg",
+  "/m/w08/dose-w08-carousel-5.jpg",
+  "/m/w08/dose-w08-carousel-6.jpg"
+ ],
+ "status": "review",
+ "updatedAt": "2026-12-31T12:00:00Z"
+}
