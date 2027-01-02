@@ -1,0 +1,12 @@
+{
+  "pieces": [
+    { "file": "dose-g52-reel.mp4", "reel": true, "secondsPerScene": 2.8,
+      "scenes": [
+        { "bg": "navy", "body": "<div class='lead' style='opacity:.8'>طالب ثانوي أو إعدادي؟ 👇</div><div class='h2' style='margin-top:20px'>قول كده بدل كده</div><div class='h1' style='font-size:84px;margin-top:20px'>بطّل تقول:<br/><span class='yellow'>«هذاكر لما أفضى»</span> 😩</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'><span class='accent'>«لما أفضى»</span><br/>ميعاد مبيجيش<br/>أبدًا</div><div class='lead muted' style='margin-top:20px'>واليوم بيخلص<br/>وانت لسه مبدأتش</div>" },
+        { "bg": "blue", "body": "<div class='h2'>قول بدلها:</div><div class='h1' style='font-size:84px;margin-top:20px'><span class='yellow'>«هذاكر<br/>من ٤ لـ ٥»</span></div><div class='lead' style='margin-top:20px'>ميعاد ثابت..<br/>زي ميعاد الدرس بالظبط</div>" },
+        { "bg": "light", "body": "<div class='h1' style='font-size:84px'>حطّه <span class='accent'>منبّه</span><br/>على الموبايل ⏰</div><div class='lead muted' style='margin-top:20px'>ولما يرنّ..<br/>ابدأ على طول من غير تفكير</div>" },
+        { "bg": "light", "logo": "center", "body": "<div class='h2' style='font-size:58px'>ابعته لصاحبك اللي<br/>دايمًا يقول <span class='accent'>«لما أفضى»</span> 😅</div><div class='lead muted'>احفظه 📌 وتابع دروس Dose</div>" }
+      ] }
+  ]
+}
